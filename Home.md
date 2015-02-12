@@ -1,5 +1,5 @@
 Welcome to the AlgorithmsProject350 wiki!
-
+Sorry if this is a bit much, but I love project planning so deal with it...
 I'll try and keep track of emails and stuff here as well as discussion we have in person.
 
 # Timeline:
