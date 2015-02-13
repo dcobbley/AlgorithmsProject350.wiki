@@ -41,3 +41,7 @@ I think maybe we pick one characteristic to compare them with, at least for star
 If we do multiple dijktra's, we could compare data structures. (Priority queue, min priority queue). 
 
 I do wonder how many algorithms we have to compare to be sufficient for the assignment. If two is enough we might want to stick with that.
+
+## 2/12/15
+Andrew:
+I think we can use the vanilla dijkstra until we understand it better.  I'm going to watch the MIT opencourseware lectures on that and they have a lecture on speeding it up.  I'm thinking the Bellman-Ford and Dijkstra variation algorithms are probably well documented with plenty of literature.  Let's look up some articles on those algorithms in terms of shortest path.
