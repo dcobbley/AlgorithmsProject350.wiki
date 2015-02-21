@@ -3,13 +3,15 @@ Comparing MIT Dijkstra vs MIT Bellman-Ford
 Testing Procedure:
 * Range of Input
 * Sample Input
-* Implementation(source Code)
+* Implementation(source Code) - pseudo code
 
 Metrics:
 * Clock time (not by itslef)
 * What other metrics??
 * Linux tools for analyzing
 
+
+EXTRAS.
 Literature:
 * 4 relavent sources
 
