@@ -7,3 +7,7 @@ http://www.ijstr.org/final-print/june2013/A-Review-And-Evaluations-Of-Shortest-P
 
 ### Improved shortest path algorithms for nearly acyclic graphs. (uses Dijkstra's)
 http://www.sciencedirect.com.proxy.lib.pdx.edu/science/article/pii/S0304397502006138#
+
+### Average-case complexity of single-source shortest-paths algorithms: lower and upper bounds. (Bellman-Ford)
+http://www.sciencedirect.com.proxy.lib.pdx.edu/science/article/pii/S0196677403000464
+
