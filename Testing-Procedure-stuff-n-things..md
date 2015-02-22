@@ -17,6 +17,7 @@ EXTRAS.
 Literature:
 * 4 relevant sources
  1. http://goo.gl/o1F9ic (links to the articles wiki)
+ 2. http://library.pdx.edu/dofd/subjects/12 (CS resources)
 
 
 ***
