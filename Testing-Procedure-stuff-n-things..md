@@ -16,7 +16,7 @@ Metrics:
 EXTRAS.
 Literature:
 * 4 relevant sources
- 1. https://github.com/dcobbley/AlgorithmsProject350/wiki/Post-cool-articles-relevant-to-the-project-here!
+ 1. http://goo.gl/o1F9ic (links to the articles wiki)
 
 
 ***
