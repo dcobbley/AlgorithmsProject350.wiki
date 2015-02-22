@@ -11,3 +11,5 @@ http://www.sciencedirect.com.proxy.lib.pdx.edu/science/article/pii/S030439750200
 ### Average-case complexity of single-source shortest-paths algorithms: lower and upper bounds. (Bellman-Ford)
 http://www.sciencedirect.com.proxy.lib.pdx.edu/science/article/pii/S0196677403000464
 
+### Shortest-Path Algorithms: A Comparison (this is from 1976 though...)
+http://goo.gl/d4nRwC
