@@ -5,5 +5,5 @@
 
 http://www.ijstr.org/final-print/june2013/A-Review-And-Evaluations-Of-Shortest-Path-Algorithms.pdf
 
-### Code examples for Dijkstra's
-http://rosettacode.org/wiki/Dijkstra%27s_algorithm
+### Improved shortest path algorithms for nearly acyclic graphs. (uses Dijkstra's)
+http://www.sciencedirect.com.proxy.lib.pdx.edu/science/article/pii/S0304397502006138#
