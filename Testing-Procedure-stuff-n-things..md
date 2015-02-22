@@ -4,6 +4,7 @@ Testing Procedure:
 * Range of Input
 * Sample Input
 * Implementation(source Code) - pseudo code
+ 1. Found some code examples for Dijkstra's: http://rosettacode.org/wiki/Dijkstra%27s_algorithm
 
 Metrics:
 * Clock time (not by itslef)
