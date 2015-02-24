@@ -5,13 +5,13 @@ Sorry if this is a bit much, but I love project planning so deal with it...
 I'll try and keep track of emails and stuff here as well as discussion we have in person.
 
 # Timeline:
-Test Plan: 2-22
+Test Plan: 2-25
 (CS 350 Hw 3 due 2-19)
 (CS 321 Hw 3 due 2-23)
 
-Calculate & hypothesize:2-25
+Calculate & hypothesize:2-27
 
-Code & Execute:3-1
+Code & Execute:3-2
 
 (CS 350 Hw 4 due 3-5)
 Analysis & what we learned:3-6
