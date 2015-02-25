@@ -5,7 +5,7 @@ Testing Procedure:
 * Sample Input
 * Implementation(source Code) - pseudo code
  1. Found some code examples for Dijkstra's: http://rosettacode.org/wiki/Dijkstra%27s_algorithm
- 2. Code from Dijkstra's with a write up: http://en.literateprograms.org/Dijkstra%27s_algorithm_%28C_Plus_Plus%29
+ 2. Code for Dijkstra's with a write up: http://en.literateprograms.org/Dijkstra%27s_algorithm_%28C_Plus_Plus%29
 
 Metrics:
 * Clock time (not by itself)
