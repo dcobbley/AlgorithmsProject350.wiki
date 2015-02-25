@@ -7,6 +7,8 @@ Testing Procedure:
  1. Found some code examples for Dijkstra's: http://rosettacode.org/wiki/Dijkstra%27s_algorithm
  2. Code for Dijkstra's with a write up: http://en.literateprograms.org/Dijkstra%27s_algorithm_%28C_Plus_Plus%29
  3. Princeton is trying to solve all of our problems... http://algs4.cs.princeton.edu/44sp/
+
+
 Metrics:
 * Clock time (not by itself)
 * What other metrics??
