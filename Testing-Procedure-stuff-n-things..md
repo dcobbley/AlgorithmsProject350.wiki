@@ -11,6 +11,8 @@ Metrics:
 * What other metrics??
 * Linux tools for analyzing
  1. Possibility, links to a tool called igraph which says it includes Dijkstra's and B-F (uses C or Python):  http://stackoverflow.com/questions/3038661/efficiently-finding-the-shortest-path-in-large-graphs/3040843#3040843
+ 2. GPROF, Ptrace, Ltrace are all tools for different metrics.
+
 
 
 EXTRAS.
