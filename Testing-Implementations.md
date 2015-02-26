@@ -5,7 +5,9 @@ time python Dijkstra.py
 ['a', 'c', 'd', 'e']
 
 real    0m0.050s
+
 user    0m0.013s
+
 sys     0m0.022s
 
     real - refers to the actual elasped time
