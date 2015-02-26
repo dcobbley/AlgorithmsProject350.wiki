@@ -1,7 +1,7 @@
 # Things we've done to test algorithms
 
 ## Python
-time python Dijkstra.py
+### time python Dijkstra.py
 ['a', 'c', 'd', 'e']
 
 real    0m0.050s
@@ -15,6 +15,8 @@ sys     0m0.022s
     sys - refers to the amount of cpu time spent inside kernel specific functions
 
 From http://www.huyng.com/posts/python-performance-analysis/
+
+### python -m cProfile -s time Dijkstra.py
 
 ## Java
 ### jconsole
