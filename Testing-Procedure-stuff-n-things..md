@@ -7,6 +7,7 @@ Testing Procedure:
  1. Found some code examples for Dijkstra's: http://rosettacode.org/wiki/Dijkstra%27s_algorithm
  2. Code for Dijkstra's with a write up: http://en.literateprograms.org/Dijkstra%27s_algorithm_%28C_Plus_Plus%29
  3. ~~Princeton is trying to solve all of our problems~~... ~~http://algs4.cs.princeton.edu/44sp/~~
+ 4. Python: http://rosettacode.org/wiki/Dijkstra%27s_algorithm#Python
 
 
 Metrics:
@@ -15,6 +16,7 @@ Metrics:
 * Linux tools for analyzing
  1. Possibility, links to a tool called igraph which says it includes Dijkstra's and B-F (uses C or Python):  http://stackoverflow.com/questions/3038661/efficiently-finding-the-shortest-path-in-large-graphs/3040843#3040843
  2. GPROF, Ptrace, Ltrace are all tools for different metrics.
+ 3. Python tools: http://www.huyng.com/posts/python-performance-analysis/
 
 
 
