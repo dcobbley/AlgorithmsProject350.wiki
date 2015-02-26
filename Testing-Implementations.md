@@ -25,6 +25,7 @@ http://stackoverflow.com/a/11822995/2611779
 ### Profiling Python:
 https://zapier.com/engineering/profiling-python-boss/  
 http://ymichael.com/2014/03/08/profiling-python-with-cprofile.html
+http://pymotw.com/2/profile/
 
 ## Java
 ### jconsole:
