@@ -29,5 +29,5 @@ Literature:
 
 ***
 ### What other questions are we left with
-* Does modified Dijkstras take negative weights?
+* ~~Does modified Dijkstras take negative weights?~~
 * How much to focus on space complexity?
