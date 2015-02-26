@@ -1,5 +1,14 @@
 # Things we've done to test algorithms
 
+## Python
+time python Dijkstra.py
+['a', 'c', 'd', 'e']
+real    0m0.050s
+user    0m0.013s
+sys     0m0.022s
+From http://www.huyng.com/posts/python-performance-analysis/
+
+## Java
 ### jconsole
 Use "jconsole _ProcessID_" to see a pretty graphs and usage information. (get PIDs by entering "jps" on the command line)
 This launches a GUI, so can't be done while SSH'd in to the servers.
