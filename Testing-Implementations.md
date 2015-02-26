@@ -19,6 +19,9 @@ From http://www.huyng.com/posts/python-performance-analysis/
 ### python -m cProfile -s time Dijkstra.py
 From https://pygabriel.wordpress.com/2010/04/14/profiling-python-c-extensions/
 
+###
+http://stackoverflow.com/a/11822995/2611779
+
 ## Java
 ### jconsole
 Use "jconsole _ProcessID_" to see a pretty graphs and usage information. (get PIDs by entering "jps" on the command line)
