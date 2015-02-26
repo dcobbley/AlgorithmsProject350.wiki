@@ -22,6 +22,9 @@ From https://pygabriel.wordpress.com/2010/04/14/profiling-python-c-extensions/
 ### pycallgraph
 http://stackoverflow.com/a/11822995/2611779
 
+### Profiling Python
+https://zapier.com/engineering/profiling-python-boss/
+
 ## Java
 ### jconsole
 Use "jconsole _ProcessID_" to see a pretty graphs and usage information. (get PIDs by entering "jps" on the command line)
