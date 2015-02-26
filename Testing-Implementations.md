@@ -1,7 +1,7 @@
 # Things we've done to test algorithms
 
 ## Python
-### time 
+### time: 
 #### time python Dijkstra.py
 ['a', 'c', 'd', 'e']
 
@@ -15,19 +15,19 @@ sys     0m0.022s
 
 From http://www.huyng.com/posts/python-performance-analysis/
 
-### cProfile
+### cProfile:
 #### python -m cProfile -s time Dijkstra.py
 From https://pygabriel.wordpress.com/2010/04/14/profiling-python-c-extensions/
 
-### pycallgraph
+### pycallgraph:
 http://stackoverflow.com/a/11822995/2611779
 
-### Profiling Python
+### Profiling Python:
 https://zapier.com/engineering/profiling-python-boss/  
 http://ymichael.com/2014/03/08/profiling-python-with-cprofile.html
 
 ## Java
-### jconsole
+### jconsole:
 Use "jconsole _ProcessID_" to see a pretty graphs and usage information. (get PIDs by entering "jps" on the command line)
 This launches a GUI, so can't be done while SSH'd in to the servers.
 Documentation: http://docs.oracle.com/javase/7/docs/technotes/guides/management/jconsole.html
