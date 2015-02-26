@@ -45,3 +45,13 @@ I do wonder how many algorithms we have to compare to be sufficient for the assi
 ## 2/12/15
 Andrew:
 I think we can use the vanilla dijkstra until we understand it better.  I'm going to watch the MIT opencourseware lectures on that and they have a lecture on speeding it up.  I'm thinking the Bellman-Ford and Dijkstra variation algorithms are probably well documented with plenty of literature.  Let's look up some articles on those algorithms in terms of shortest path.
+
+##2/25/15
+Group Meeting:
+Still to do
+* Modify data set(no negatives)
+* Get our Dijkstra's to take same source input as our Bellman.
+* More on Metrics in Python, but we have a good start.
+* Add global incrementers to a copy of the source code to count metrics ourselves & check Pythons metrics.
+
+Got a ton done today. Settled on Python, got a basis for metrics and a Bellman-Ford algorithm to use.
