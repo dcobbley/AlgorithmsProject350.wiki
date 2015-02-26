@@ -4,10 +4,8 @@
 ### time python Dijkstra.py
 ['a', 'c', 'd', 'e']
 
-real    0m0.050s
-
-user    0m0.013s
-
+real    0m0.050s  
+user    0m0.013s  
 sys     0m0.022s
 
     real - refers to the actual elasped time
@@ -23,7 +21,7 @@ From https://pygabriel.wordpress.com/2010/04/14/profiling-python-c-extensions/
 http://stackoverflow.com/a/11822995/2611779
 
 ### Profiling Python
-https://zapier.com/engineering/profiling-python-boss/
+https://zapier.com/engineering/profiling-python-boss/  
 http://ymichael.com/2014/03/08/profiling-python-with-cprofile.html
 
 ## Java
