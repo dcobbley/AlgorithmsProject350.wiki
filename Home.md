@@ -55,3 +55,7 @@ Still to do
 * Add global incrementers to a copy of the source code to count metrics ourselves & check Pythons metrics.
 
 Got a ton done today. Settled on Python, got a basis for metrics and a Bellman-Ford algorithm to use.
+
+## 3/6/15
+Think we finally settled on Dijkstra code, need to write a wrapper.
+We will be inserting the B-F source input function into the Dij code, adding a wrapper that will take that data structure (List of lists of dictionary) into a graph that Dij can use.
