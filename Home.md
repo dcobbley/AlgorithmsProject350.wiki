@@ -64,10 +64,12 @@ We will be inserting the B-F source input function into the Dij code, adding a w
 Andrew
 * Pseudocode
 * datastructure with expanation
+
 Katie
 * correctness proof (notes & internet)
 * termination proff
 * Big O
+
 David
 * Bibliography
 * Results & what we learned
