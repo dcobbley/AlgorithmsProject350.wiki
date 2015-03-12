@@ -62,14 +62,13 @@ We will be inserting the B-F source input function into the Dij code, adding a w
 
 ## 3/10/15
 Andrew
--Pseudocode
--datastructure with expanation
--
+*Pseudocode
+*datastructure with expanation
 Katie
--correctness proof (notes & internet)
--termination proff
--Big O
+*correctness proof (notes & internet)
+*termination proff
+*Big O
 David
--Bibliography
--Results & what we learned
--testing
+*Bibliography
+*Results & what we learned
+*testing
