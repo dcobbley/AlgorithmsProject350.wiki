@@ -66,9 +66,9 @@ Andrew
 * datastructure with expanation
 
 Katie
-* correctness proof (notes & internet)
-* termination proff
-* Big O
+- [x] correctness proof (notes & internet)
+- [x] termination proff
+- [x] Big O
 - [ ] stuff
 
 David
