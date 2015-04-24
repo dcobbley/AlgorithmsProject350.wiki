@@ -67,7 +67,7 @@ Andrew
 
 Katie
 * correctness proof (notes & internet)
-* termination proff
+* termination proff [ ]
 * Big O
 
 David
